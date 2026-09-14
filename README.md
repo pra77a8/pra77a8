@@ -1,74 +1,233 @@
+<!-- ==================== HEADER ==================== -->
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<h1 align="center">Hi 👋, I'm Pranit Adhangle</h1>
+
+<h3 align="center">
+AI Product Builder | Full Stack Developer | AI/ML Enthusiast
+</h3>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=180&section=header&text=Pranit%20Adhangle&fontSize=50&animation=fadeIn&fontColor=ffffff" width="100%" />
+  <a href="https://my-portfolio-7pi6.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-2EB2F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/pranit-adhangle-590718322/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="mailto:pranitadhangle908@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+
+  <a href="https://github.com/pra77a8">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
 
 <p align="center">
-  <strong>Data Science & MERN Stack Developer from India 🇮🇳</strong><br/>
-  🏆 SIH Finalist | 🎓 B.Tech Student | 💻 IBM Data Science (In Progress)
+  <img src="https://komarev.com/ghpvc/?username=pra77a8&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views"/>
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+
+<!-- ==================== BADGES ==================== -->
+
+### 🎖 Developer Badges & Achievements
+
+<p align="center">
+
+  <img src="https://img.shields.io/badge/Smart%20India%20Hackathon-2025%20Finalist-orange?style=for-the-badge&logo=target&logoColor=white" alt="SIH Finalist"/>
+
+  <img src="https://img.shields.io/badge/Hack4Innovation-Top%203-success?style=for-the-badge&logo=trophy&logoColor=white" alt="Hack4Innovation Top 3"/>
+
+  <img src="https://img.shields.io/badge/GSSoC-2026%20Contributor-purple?style=for-the-badge&logo=github&logoColor=white" alt="GSSoC Contributor"/>
+
+  <img src="https://img.shields.io/badge/AI%20Product-Builder-0e75b6?style=for-the-badge&logo=react&logoColor=white" alt="AI Product Builder"/>
+
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+
+<!-- ==================== ABOUT ==================== -->
+
+### 🛠 About Me
+
+- 🎓 **Computer Engineering Student** passionate about building practical software solutions.
+- 🤖 Currently exploring **AI/ML, Full Stack Development, and AI-powered applications**.
+- 🚀 **SIH 2025 Finalist** with experience building solutions for real-world problem statements.
+- 🌱 Currently strengthening my skills in **React, JavaScript, Backend Development, DSA, and Machine Learning**.
+- 👯 Open to collaborating on **Open Source, Hackathons, AI/ML, and Full Stack projects**.
+- 💡 I enjoy turning complex problems into **simple, practical, and scalable applications**.
+- 📫 Reach me at **pranitadhangle908@gmail.com**.
+
+
+### 🌐 Connect With Me
+
+<p align="left">
+
+  <a href="https://my-portfolio-7pi6.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-2EB2F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/pranit-adhangle-590718322/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="mailto:pranitadhangle908@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+
+<!-- ==================== TECHNOLOGIES ==================== -->
+
+### 🚀 Technologies & Tools
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img
+      src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,react,nodejs,express,fastapi,mongodb,mysql,postgres,git,github,docker,linux,postman,vscode&perline=9"
+      alt="Technologies and Tools"
+    />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pra77a8&label=Profile%20views&color=0e75b6&style=flat-square" alt="profile views" />
+  <strong>
+    Languages • Frontend • Backend • Databases • AI/ML • DevOps • Developer Tools
+  </strong>
 </p>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### 📊 My GitHub 3D Contribution Grid
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pra77a8&theme=radical" width="100%" alt="Pranit's GitHub Contribution Grid" />
-</p>
 
----
+<!-- ==================== WHAT I BUILD ==================== -->
 
-### 👨‍💻 About Me
-
-- 🔭 **Current Focus:** Building production-ready Data Science & MERN Stack real-world projects.
-- 🌱 **Learning Curve:** Machine Learning models, Deep Learning, and Advanced Data Engineering (pursuing IBM Data Science Professional Certificate).
-- 👯 **Collaboration:** Looking to team up for high-impact Hackathons, MERN deployments, and ML initiatives.
-- 🤝 **Seeking Help With:** System design, microservices, and deploying scalable MERN applications.
-- 💬 **Let's Talk About:** Data Science, MERN Stack, Java, SQL, and End-to-End Project Architecture.
-
-📥 **Connect & Explore:**
-* 📧 **Email:** [pranitadhangle908@gmail.com](mailto:pranitadhangle908@gmail.com)
-* 💼 **LinkedIn:** [linkedin.com/in/pranit-adhangle](https://www.linkedin.com/in/pranit-adhangle-590718322)
-* 🚀 **Projects Portfolio:** [github.com/pra77a8](https://github.com/pra77a8)
-
----
-
-### 🛠 Languages & Tools
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <strong>Languages</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /><br/>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-    </td>
-    <td align="center" width="33%">
-      <strong>Web Development</strong><br/><br/>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" /><br/>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-    </td>
-    <td align="center" width="33%">
-      <strong>DevOps & Tools</strong><br/><br/>
-      <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /><br/>
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-    </td>
-  </tr>
-</table>
-
----
-
-### 📈 Metrics & Activity
+### 💻 What I Build
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pra77a8&show_icons=true&theme=radical&rank_icon=github" alt="Pranit's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pra77a8&layout=compact&theme=radical" alt="Top Languages" width="48%" />
+
+  <img src="https://img.shields.io/badge/Full%20Stack-Web%20Applications-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-AI%2FML-FF6F00?style=for-the-badge&logo=python&logoColor=white"/>
+
+  <img src="https://img.shields.io/badge/Automation-Developer%20Tools-0e75b6?style=for-the-badge&logo=github&logoColor=white"/>
+
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pra77a8&theme=radical" alt="GitHub Activity Graph" width="97%" />
+  <strong>
+    I build projects that combine software engineering, automation,
+    data, and AI to solve real-world problems.
+  </strong>
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+
+<!-- ==================== GITHUB STATS ==================== -->
+
+### 📈 GitHub Stats
+
+<p align="center">
+
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pra77a8&theme=radical"
+    alt="Pranit's GitHub Profile Details"
+    width="100%"
+  />
+
+</p>
+
+<p align="center">
+
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pra77a8&theme=radical"
+    alt="Pranit's GitHub Stats"
+  />
+
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pra77a8&theme=radical&utcOffset=5.5"
+    alt="Pranit's Productive Time"
+  />
+
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+
+<!-- ==================== PROGRAMMER GIF ==================== -->
+
+<div align="center">
+
+  <img
+    width="850"
+    alt="Programmer Animation"
+    src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif"
+  />
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+
+<!-- ==================== DEV QUOTE ==================== -->
+
+## ✍️ Random Dev Quote
+
+<div align="center">
+
+  <img
+    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"
+    alt="Random Dev Quote"
+  />
+
+</div>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+
+<!-- ==================== COLLABORATION ==================== -->
+
+## 💡 Let's Collaborate!
+
+<p align="center">
+  🚀 Have a project idea, hackathon concept, or open-source opportunity?
+  <br/>
+  I'm always excited to collaborate, learn, and build something meaningful.
+</p>
+
+<p align="center">
+
+  <a href="https://my-portfolio-7pi6.vercel.app/">
+    <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+
+  <a href="https://github.com/pra77a8">
+    <img src="https://img.shields.io/badge/Explore%20My%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+
+<!-- ==================== FUN FACT ==================== -->
+
+### ⚡ Fun Fact
+
+💬 I enjoy building projects, participating in hackathons,
+exploring AI, and turning random ideas into working software.
+
+<br/>
+
+<p align="center">
+  <strong>⭐ Thanks for visiting my profile! ⭐</strong>
 </p>
