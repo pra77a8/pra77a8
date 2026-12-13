@@ -1,233 +1,260 @@
-<!-- ==================== HEADER ==================== -->
+&#x20;\<!-- ==================== PROFILE HEADER ==================== -->
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+\<div align="center">
 
-<h1 align="center">Hi 👋, I'm Pranit Adhangle </h1>
+\<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)" width="100%">
 
-<h3 align="center">
-AI Product Builder | Full Stack Developer | AI/ML Enthusiast
-</h3>
+# Hi 👋, I'm Pranit Adhangle
 
-<p align="center">
-  <a href="https://my-portfolio-7pi6.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-2EB2F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
+### AI Engineer | Product Builder | Full Stack Developer
 
-  <a href="https://www.linkedin.com/in/pranit-adhangle-590718322/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+**Building intelligent applications. Turning ideas into products. Solving real-world problems with technology.**
 
-  <a href="mailto:pranitadhangle908@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+\<p>   \<a href="[https://my-portfolio-7pi6.vercel.app/](https://my-portfolio-7pi6.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-2EB2F6?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-2EB2F6?style=for-the-badge\&logo=vercel\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/pranit-adhangle-590718322/](https://www.linkedin.com/in/pranit-adhangle-590718322/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:pranitadhangle908\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>   \<a href="[https://github.com/pra77a8](https://github.com/pra77a8)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a> \</p>
 
-  <a href="https://github.com/pra77a8">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
+\<img src="[https://komarev.com/ghpvc/?username=pra77a8&label=Profile%20Views&color=0e75b6&style=flat-square](https://komarev.com/ghpvc/?username=pra77a8\&label=Profile%20Views\&color=0e75b6\&style=flat-square)"/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pra77a8&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views"/>
-</p>
+\<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)" width="100%">
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+\</div>
 
+\<!-- ==================== ABOUT ME ==================== -->
 
-<!-- ==================== BADGES ==================== -->
+## 🧑‍💻 About Me
 
-### 🎖 Developer Badges & Achievements
+I'm a Computer Engineering student, AI enthusiast, and product builder interested in developing practical software solutions that solve real-world problems.
 
-<p align="center">
+- 🤖 Exploring **AI Engineering, Generative AI, LLMs, RAG, and AI-powered applications**.
+- 💻 Building full-stack applications and working on **real-world client projects**.
+- 🚀 **Smart India Hackathon 2025 Finalist** with experience in developing problem-driven solutions.
+- 🏆 Multiple hackathon recognitions, including national-level competitions.
+- 🌱 Currently strengthening my foundations in **DSA, Software Engineering, Backend Development, and AI/ML**.
+- 🌍 Exploring **Google Summer of Code (GSoC) and LFX Mentorship** organizations to contribute to open-source projects and improve my engineering skills.
+- 🤝 Open to collaborating on AI products, open source, hackathons, and interesting engineering projects.
 
-  <img src="https://img.shields.io/badge/Smart%20India%20Hackathon-2025%20Finalist-orange?style=for-the-badge&logo=target&logoColor=white" alt="SIH Finalist"/>
+> I believe in learning by building, understanding the fundamentals, and shipping software that creates real value.
 
-  <img src="https://img.shields.io/badge/Hack4Innovation-Top%203-success?style=for-the-badge&logo=trophy&logoColor=white" alt="Hack4Innovation Top 3"/>
+\<!-- ==================== ACHIEVEMENTS ==================== -->
 
-  <img src="https://img.shields.io/badge/GSSoC-2026%20Contributor-purple?style=for-the-badge&logo=github&logoColor=white" alt="GSSoC Contributor"/>
+## 🏆 Achievements & Recognition
 
-  <img src="https://img.shields.io/badge/AI%20Product-Builder-0e75b6?style=for-the-badge&logo=react&logoColor=white" alt="AI Product Builder"/>
+\<p align="center">   \<img src="[https://img.shields.io/badge/AI--THON%202.0-1st%20Runner%20Up-gold?style=for-the-badge&logo=trophy&logoColor=white](https://img.shields.io/badge/AI--THON%202.0-1st%20Runner%20Up-gold?style=for-the-badge\&logo=trophy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Code_Apex%203.0-Finalist-blue?style=for-the-badge&logo=target&logoColor=white](https://img.shields.io/badge/Code_Apex%203.0-Finalist-blue?style=for-the-badge\&logo=target\&logoColor=white)"/> \</p>
 
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/SIH%202025-National%20Finalist-orange?style=for-the-badge&logo=target&logoColor=white](https://img.shields.io/badge/SIH%202025-National%20Finalist-orange?style=for-the-badge\&logo=target\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Hack4Innovation-Top%203-success?style=for-the-badge&logo=trophy&logoColor=white](https://img.shields.io/badge/Hack4Innovation-Top%203-success?style=for-the-badge\&logo=trophy\&logoColor=white)"/> \</p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+\<p align="center">   \<img src="[https://img.shields.io/badge/GSSoC%202026-Contributor-purple?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GSSoC%202026-Contributor-purple?style=for-the-badge\&logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/DSA%20Mini%20Project-Competition%20Winner-9B59B6?style=for-the-badge&logo=java&logoColor=white](https://img.shields.io/badge/DSA%20Mini%20Project-Competition%20Winner-9B59B6?style=for-the-badge\&logo=java\&logoColor=white)"/> \</p>
 
+### Highlights
 
-<!-- ==================== ABOUT ==================== -->
+| Achievement                    | Recognition                    |
+| :----------------------------- | :----------------------------- |
+| AI-THON 2.0                    | 🥈 1st Runner Up               |
+| VIT Code_Apex 3.0              | 🎯 Finalist                    |
+| Smart India Hackathon 2025     | 🚀 Finalist                    |
+| Hack4Innovation                | 🥉 Top 3                       |
+| GirlScript Summer of Code 2026 | 🌍 Contributor                 |
+| DSA Mini Project Competition   | 🏆 Winner                      |
+| International Conference 2025  | 📄 Research Paper Presentation |
 
-### 🛠 About Me
+\<!-- ==================== CURRENT WORK ==================== -->
 
-- 🎓 **Computer Engineering Student** passionate about building practical software solutions.
-- 🤖 Currently exploring **AI/ML, Full Stack Development, and AI-powered applications**.
-- 🚀 **SIH 2025 Finalist** with experience building solutions for real-world problem statements.
-- 🌱 Currently strengthening my skills in **React, JavaScript, Backend Development, DSA, and Machine Learning**.
-- 👯 Open to collaborating on **Open Source, Hackathons, AI/ML, and Full Stack projects**.
-- 💡 I enjoy turning complex problems into **simple, practical, and scalable applications**.
-- 📫 Reach me at **pranitadhangle908@gmail.com**.
+## 💼 Currently Working On
 
+I enjoy taking projects beyond prototypes and building solutions for actual users.
 
-### 🌐 Connect With Me
+### 🚀 Client Projects
 
-<p align="left">
+| Project                            | Focus                                         | Status      |
+| :--------------------------------- | :-------------------------------------------- | :---------- |
+| [SpiceTein](https://spicetein.in/) | Web development & digital product development | In Progress |
+| Academy Growth                     | Education & academy-focused digital solutions | In Progress |
+| La Barista                         | Client-focused digital product development    | In Progress |
 
-  <a href="https://my-portfolio-7pi6.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-2EB2F6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
+Working on these projects is helping me gain practical experience with development workflows, understanding client requirements, implementation, and delivering usable software.
 
-  <a href="https://www.linkedin.com/in/pranit-adhangle-590718322/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+### 🔬 Current Learning & Exploration
 
-  <a href="mailto:pranitadhangle908@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
+- **AI Engineering:** LLM applications, RAG pipelines, embeddings, vector databases, and model integration.
+- **LLM Fine-tuning:** Exploring LoRA, QLoRA, and Hugging Face workflows.
+- **Backend Engineering:** API design, databases, authentication, and deployment.
+- **Open Source:** Exploring GSoC and LFX organizations, understanding their codebases, and preparing meaningful contributions.
 
-</p>
+\<!-- ==================== AI ENGINEERING ==================== -->
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+## 🤖 AI Engineering & Generative AI
 
+I'm particularly interested in the engineering behind modern AI applications — from data preparation and embeddings to retrieval, model integration, and deployment.
 
-<!-- ==================== TECHNOLOGIES ==================== -->
+### AI / ML Foundations
 
-### 🚀 Technologies & Tools
+\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=plotly\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)"/> \</p>
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img
-      src="https://skillicons.dev/icons?i=cpp,java,python,js,ts,react,nodejs,express,fastapi,mongodb,mysql,postgres,git,github,docker,linux,postman,vscode&perline=9"
-      alt="Technologies and Tools"
-    />
-  </a>
-</p>
+### Generative AI & LLM Engineering
 
-<p align="center">
-  <strong>
-    Languages • Frontend • Backend • Databases • AI/ML • DevOps • Developer Tools
-  </strong>
-</p>
+\<p>   \<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Prompt%20Engineering-6366F1?style=for-the-badge](https://img.shields.io/badge/Prompt%20Engineering-6366F1?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge\&logo=openai\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)"/> \</p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+### RAG & Knowledge Retrieval
 
+\<p>   \<img src="[https://img.shields.io/badge/RAG%20Pipelines-0E7490?style=for-the-badge](https://img.shields.io/badge/RAG%20Pipelines-0E7490?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Embeddings-2563EB?style=for-the-badge](https://img.shields.io/badge/Embeddings-2563EB?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Vector%20Databases-7C3AED?style=for-the-badge](https://img.shields.io/badge/Vector%20Databases-7C3AED?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge\&logo=qdrant\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Semantic%20Search-0891B2?style=for-the-badge](https://img.shields.io/badge/Semantic%20Search-0891B2?style=for-the-badge)"/> \</p>
 
-<!-- ==================== WHAT I BUILD ==================== -->
+### Model Training & Fine-tuning
 
-### 💻 What I Build
+\<p>   \<img src="[https://img.shields.io/badge/LoRA-7C3AED?style=for-the-badge](https://img.shields.io/badge/LoRA-7C3AED?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/QLoRA-9333EA?style=for-the-badge](https://img.shields.io/badge/QLoRA-9333EA?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/PEFT-2563EB?style=for-the-badge](https://img.shields.io/badge/PEFT-2563EB?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge\&logo=huggingface\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Dataset%20Preparation-0F766E?style=for-the-badge](https://img.shields.io/badge/Dataset%20Preparation-0F766E?style=for-the-badge)"/> \</p>
 
-<p align="center">
+### AI Application Engineering
 
-  <img src="https://img.shields.io/badge/Full%20Stack-Web%20Applications-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+- LLM API integration and orchestration
+- Document processing and intelligent information extraction
+- Data preprocessing and chunking strategies
+- Embedding generation and similarity search
+- Retrieval-Augmented Generation (RAG)
+- Context management and prompt design
+- AI-powered backend APIs
+- Model evaluation and experimentation
+- Exploring fine-tuning and model deployment workflows
 
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-AI%2FML-FF6F00?style=for-the-badge&logo=python&logoColor=white"/>
+\<!-- ==================== FULL STACK ==================== -->
 
-  <img src="https://img.shields.io/badge/Automation-Developer%20Tools-0e75b6?style=for-the-badge&logo=github&logoColor=white"/>
+## 🌐 Full Stack Development
 
-</p>
+### Languages
 
-<p align="center">
-  <strong>
-    I build projects that combine software engineering, automation,
-    data, and AI to solve real-world problems.
-  </strong>
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=cpp,java,python,js,ts](https://skillicons.dev/icons?i=cpp,java,python,js,ts)"/> \</p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+### Frontend
 
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)"/>
+\</p>
 
-<!-- ==================== GITHUB STATS ==================== -->
+### Backend & APIs
 
-### 📈 GitHub Stats
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi](https://skillicons.dev/icons?i=nodejs,express,fastapi)"/> \</p>
 
-<p align="center">
+### Databases
 
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pra77a8&theme=radical"
-    alt="Pranit's GitHub Profile Details"
-    width="100%"
-  />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres](https://skillicons.dev/icons?i=mongodb,mysql,postgres)"/>
+\</p>
 
-</p>
+### Developer Tools & Infrastructure
 
-<p align="center">
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode](https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode)"/>
+\</p>
 
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pra77a8&theme=radical"
-    alt="Pranit's GitHub Stats"
-  />
+\<!-- ==================== WHAT I BUILD ==================== -->
 
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pra77a8&theme=radical&utcOffset=5.5"
-    alt="Pranit's Productive Time"
-  />
+## ⚡ What I Build
 
-</p>
+\<table> \<tr> \<td width="50%" valign="top">
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+### 🤖 AI-Powered Applications
 
+- LLM-based applications
+- RAG and document intelligence
+- AI assistants and automation
+- Intelligent data processing
 
-<!-- ==================== PROGRAMMER GIF ==================== -->
+\</td> \<td width="50%" valign="top">
 
-<div align="center">
+### 🌐 Full Stack Products
 
-  <img
-    width="850"
-    alt="Programmer Animation"
-    src="https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif"
-  />
+- End-to-end web applications
+- REST APIs and backend systems
+- Database-driven applications
+- Client-focused digital products
 
-</div>
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+### 🧠 Machine Learning
 
+- Data preprocessing
+- Embedding models
+- Semantic search
+- Model experimentation
 
-<!-- ==================== DEV QUOTE ==================== -->
+\</td> \<td width="50%" valign="top">
 
-## ✍️ Random Dev Quote
+### 🌍 Open Source & Innovation
 
-<div align="center">
+- Open-source contributions
+- Hackathon prototypes
+- Developer tools
+- Collaborative engineering
 
-  <img
-    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"
-    alt="Random Dev Quote"
-  />
+\</td> \</tr> \</table>
 
-</div>
+\<!-- ==================== GITHUB STATS ==================== -->
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+## 📊 GitHub Statistics
 
+\<div align="center">
 
-<!-- ==================== COLLABORATION ==================== -->
+\<img width="100%" src="[https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pra77a8&theme=radical](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pra77a8\&theme=radical)" alt="GitHub Profile Details"/>
 
-## 💡 Let's Collaborate!
+\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pra77a8&theme=radical](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pra77a8\&theme=radical)" alt="GitHub Statistics"/>
 
-<p align="center">
-  🚀 Have a project idea, hackathon concept, or open-source opportunity?
-  <br/>
-  I'm always excited to collaborate, learn, and build something meaningful.
-</p>
+\<img width="49%" src="[https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pra77a8&theme=radical&utcOffset=5.5](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pra77a8\&theme=radical\&utcOffset=5.5)" alt="Productive Time"/>
 
-<p align="center">
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=pra77a8&theme=radical](https://github-readme-streak-stats.herokuapp.com/?user=pra77a8\&theme=radical)" alt="GitHub Streak"/>
 
-  <a href="https://my-portfolio-7pi6.vercel.app/">
-    <img src="https://img.shields.io/badge/Explore%20My%20Portfolio-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
+\</div>
 
-  <a href="https://github.com/pra77a8">
-    <img src="https://img.shields.io/badge/Explore%20My%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+\<!-- ==================== PROGRAMMING ACTIVITY ==================== -->
 
-</p>
+## 💻 Coding Activity
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+\<div align="center">
 
+\<img width="80%" src="[https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif](https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif)" alt="Programmer Animation"/>
 
-<!-- ==================== FUN FACT ==================== -->
+\</div>
 
-### ⚡ Fun Fact
+\<!-- ==================== OPEN SOURCE ==================== -->
 
-💬 I enjoy building projects, participating in hackathons,
-exploring AI, and turning random ideas into working software.
+## 🌍 Open Source Journey
 
-<br/>
+Currently exploring open-source ecosystems and organizations participating in:
 
-<p align="center">
-  <strong>⭐ Thanks for visiting my profile! ⭐</strong>
-</p>
+- Google Summer of Code (GSoC)
+- LFX Mentorship
+
+My focus is on:
+
+- Understanding large codebases and project architecture.
+- Learning Git workflows and collaborative development.
+- Identifying beginner-friendly issues and contributing meaningful fixes.
+- Improving code quality, testing, documentation, and engineering practices.
+
+**The goal is to become a better engineer by contributing to real-world software.**
+
+\<!-- ==================== CONNECT ==================== -->
+
+## 🤝 Let's Connect & Build Something
+
+I'm always interested in collaborating with developers, AI enthusiasts, founders, and open-source contributors.
+
+Whether it's an AI product, a hackathon idea, a full-stack application, or an open-source project, let's build something meaningful!
+
+\<p align="center">
+&#x20; \<a href="[https://my-portfolio-7pi6.vercel.app/](https://my-portfolio-7pi6.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore%20Portfolio-2EB2F6?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Explore%20Portfolio-2EB2F6?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/pranit-adhangle-590718322/](https://www.linkedin.com/in/pranit-adhangle-590718322/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:pranitadhangle908\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Let](https://img.shields.io/badge/Let)'s%20Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+&#x20; \</a>
+\</p>
+
+\<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+**Keep Learning. Keep Building. Keep Shipping. 🚀**
+
+\<img src="[https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)" width="100%">
+
+\</div>
